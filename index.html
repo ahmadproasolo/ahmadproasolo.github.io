@@ -1,26 +1,25 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CV Online Nama Anda</title>
+  <title>Ahmad Sulaeman - Web Developer and Backend Engineer</title>
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 </head>
 <body>
 
-  <!-- ===== NAVBAR ===== -->
+  <!-- NAVBAR -->
   <header id="navbar">
     <div class="container nav-container">
-      <div class="logo">My<span>CV</span></div>
+      <div class="logo">ahmad<span>.dev</span></div>
       <nav>
         <ul class="nav-links" id="navLinks">
-          <li><a href="#hero">Beranda</a></li>
-          <li><a href="#about">Tentang</a></li>
-          <li><a href="#skills">Keahlian</a></li>
-          <li><a href="#experience">Pengalaman</a></li>
-          <li><a href="#projects">Proyek</a></li>
-          <li><a href="#contact">Kontak</a></li>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
         <button class="hamburger" id="hamburger" aria-label="Menu">
           <span></span><span></span><span></span>
@@ -29,170 +28,183 @@
     </div>
   </header>
 
-  <!-- ===== HERO ===== -->
+  <!-- HERO -->
   <section id="hero">
-    <div class="hero-content">
-      <div class="hero-avatar">
-        <img src="https://api.dicebear.com/7.x/bottts/svg?seed=MyCVOnline&backgroundColor=0369a1" alt="Avatar" />
+    <div class="hero-bg-blur"></div>
+    <div class="container hero-container">
+      <div class="hero-text">
+        <p class="hero-tag">&#128075; Hai, nama saya</p>
+        <h1>Ahmad <span>Sulaeman</span></h1>
+        <h2 id="typedText"></h2>
+        <p class="hero-desc">Saya suka bangun hal-hal dari nol, mulai dari logika di balik layar sampai tampilan yang enak dilihat. Berbasis di Tangerang, terbuka untuk project dan kolaborasi baru.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">Lihat Project</a>
+          <a href="mailto:sulaemaahmad67@gmail.com" class="btn btn-outline"><i class="fas fa-envelope"></i> Email Saya</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/ahmadproasolo" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://wa.me/6281282925095" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="mailto:sulaemaahmad67@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
       </div>
-      <p class="hero-greeting">Halo, saya </p>
-      <h1 class="hero-name">Ahmad <span>Sulaeman</span></h1>
-      <h2 class="hero-title" id="typedText"></h2>
-      <p class="hero-desc">
-        Seorang profesional yang bersemangat dalam menciptakan solusi inovatif dan
-        berdampak nyata. Siap berkolaborasi dan bertumbuh bersama.
-      </p>
-      <div class="hero-buttons">
-        <a href="#contact" class="btn btn-primary">Hubungi Saya</a>
-        <a href="#projects" class="btn btn-outline">Lihat Proyek</a>
-      </div>
-      <div class="hero-socials">
-        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
-        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-        <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      <div class="hero-visual">
+        <div class="hero-card-wrapper">
+          <div class="hero-avatar-ring">
+            <img src="https://api.dicebear.com/9.x/initials/svg?seed=Ahmad+Sulaeman&backgroundColor=1d4ed8&fontFamily=Helvetica&fontSize=38&fontWeight=700" alt="Ahmad Sulaeman" />
+          </div>
+          <div class="hero-badge badge-1"><i class="fab fa-js"></i> JavaScript</div>
+          <div class="hero-badge badge-2"><i class="fab fa-python"></i> Python</div>
+          <div class="hero-badge badge-3"><i class="fab fa-php"></i> PHP</div>
+        </div>
       </div>
     </div>
-    <div class="hero-scroll-hint">
-      <span>Scroll ke bawah</span>
-      <i class="fas fa-chevron-down bounce"></i>
-    </div>
+    <a href="#about" class="scroll-down"><i class="fas fa-chevron-down"></i></a>
   </section>
 
-  <!-- ===== EXPERIENCE ===== -->
-  <section id="experience" class="section">
+  <!-- ABOUT -->
+  <section id="about" class="section">
     <div class="container">
-      <h2 class="section-title">Pengalaman <span>Kerja</span></h2>
-      <p class="section-subtitle">Perjalanan karir profesional saya</p>
-      <div class="timeline">
-        <div class="timeline-item fade-in">
-          <div class="timeline-dot"></div>
-          <div class="timeline-card">
-            <span class="timeline-date"><i class="fas fa-calendar-alt"></i> 2023 – Sekarang</span>
-            <h3>Senior Developer</h3>
-            <h4>PT. Teknologi Maju Indonesia</h4>
-            <p>Memimpin tim pengembangan produk utama perusahaan, merancang arsitektur sistem, dan melakukan code review.</p>
-            <div class="timeline-tags"><span>React</span><span>Node.js</span><span>PostgreSQL</span></div>
+      <div class="about-grid">
+        <div class="about-left fade-in">
+          <div class="about-img-box">
+            <div class="about-img-inner">
+              <img src="https://api.dicebear.com/9.x/initials/svg?seed=AS&backgroundColor=1e3a8a&fontFamily=Helvetica&fontSize=52&fontWeight=700" alt="AS" />
+            </div>
+            <div class="about-info-card">
+              <div class="info-row"><i class="fas fa-map-marker-alt"></i><span>Tangerang, Indonesia</span></div>
+              <div class="info-row"><i class="fas fa-circle status-dot"></i><span>Open to work</span></div>
+            </div>
           </div>
         </div>
-        <div class="timeline-item fade-in">
-          <div class="timeline-dot"></div>
-          <div class="timeline-card">
-            <span class="timeline-date"><i class="fas fa-calendar-alt"></i> 2021 – 2023</span>
-            <h3>Web Developer</h3>
-            <h4>CV. Digital Kreatif</h4>
-            <p>Mengembangkan dan memelihara aplikasi web untuk klien berbagai industri, mulai dari e-commerce hingga sistem manajemen internal.</p>
-            <div class="timeline-tags"><span>JavaScript</span><span>PHP</span><span>MySQL</span></div>
+        <div class="about-right fade-in">
+          <span class="section-label">Tentang Saya</span>
+          <h2 class="section-title-left">Sedikit cerita <span>tentang saya</span></h2>
+          <p>Nama saya Ahmad Sulaeman, developer yang fokus di backend dan suka ngutak-ngatik server-side logic. Saya mulai coding dari rasa penasaran, pengen tahu gimana aplikasi bisa hidup dan bekerja di balik layar.</p>
+          <p>Sekarang saya aktif belajar dan membangun project sendiri, dari REST API sederhana sampai aplikasi web full-stack. Buat saya, coding bukan cuma skill, ini cara saya berpikir dan menyelesaikan masalah.</p>
+          <div class="about-highlights">
+            <div class="highlight-item"><i class="fas fa-code"></i><div><strong>Backend Focused</strong><span>Suka bangun sistem yang solid dan scalable</span></div></div>
+            <div class="highlight-item"><i class="fas fa-bolt"></i><div><strong>Fast Learner</strong><span>Teknologi baru? Tantangan yang saya suka</span></div></div>
+            <div class="highlight-item"><i class="fas fa-handshake"></i><div><strong>Open Collaboration</strong><span>Terbuka untuk freelance dan project bareng</span></div></div>
           </div>
-        </div>
-        <div class="timeline-item fade-in">
-          <div class="timeline-dot"></div>
-          <div class="timeline-card">
-            <span class="timeline-date"><i class="fas fa-calendar-alt"></i> 2020 – 2021</span>
-            <h3>Junior Developer (Magang)</h3>
-            <h4>Startup Inovasi Nusantara</h4>
-            <p>Berpartisipasi dalam pengembangan fitur aplikasi mobile, melakukan testing, dan membantu dokumentasi teknis.</p>
-            <div class="timeline-tags"><span>Flutter</span><span>Firebase</span><span>Dart</span></div>
-          </div>
+          <a href="https://wa.me/6281282925095" target="_blank" class="btn btn-primary"><i class="fab fa-whatsapp"></i> Ngobrol di WA</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===== PROJECTS ===== -->
-  <section id="projects" class="section section-alt">
+  <!-- SKILLS -->
+  <section id="skills" class="section section-alt">
     <div class="container">
-      <h2 class="section-title">Proyek <span>Saya</span></h2>
-      <p class="section-subtitle">Beberapa proyek yang telah saya kerjakan</p>
+      <span class="section-label center">Tech Stack</span>
+      <h2 class="section-title center">Yang saya <span>kuasai</span></h2>
+      <p class="section-subtitle">Teknologi yang saya pakai sehari-hari</p>
+      <div class="skills-category">
+        <h3 class="cat-title"><i class="fas fa-globe"></i> Frontend</h3>
+        <div class="skills-grid">
+          <div class="skill-card fade-in"><i class="fab fa-html5 skill-icon" style="color:#e44d26;"></i><span>HTML5</span><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+          <div class="skill-card fade-in"><i class="fab fa-css3-alt skill-icon" style="color:#264de4;"></i><span>CSS3</span><div class="skill-bar"><div class="skill-fill" data-width="82"></div></div></div>
+          <div class="skill-card fade-in"><i class="fab fa-js skill-icon" style="color:#f7df1e;"></i><span>JavaScript</span><div class="skill-bar"><div class="skill-fill" data-width="78"></div></div></div>
+          <div class="skill-card fade-in"><i class="fab fa-react skill-icon" style="color:#61dafb;"></i><span>React</span><div class="skill-bar"><div class="skill-fill" data-width="65"></div></div></div>
+        </div>
+      </div>
+      <div class="skills-category">
+        <h3 class="cat-title"><i class="fas fa-server"></i> Backend</h3>
+        <div class="skills-grid">
+          <div class="skill-card fade-in"><i class="fab fa-php skill-icon" style="color:#8892be;"></i><span>PHP</span><div class="skill-bar"><div class="skill-fill" data-width="75"></div></div></div>
+          <div class="skill-card fade-in"><i class="fab fa-python skill-icon" style="color:#3572A5;"></i><span>Python</span><div class="skill-bar"><div class="skill-fill" data-width="72"></div></div></div>
+          <div class="skill-card fade-in"><i class="fas fa-database skill-icon" style="color:#f29111;"></i><span>MySQL</span><div class="skill-bar"><div class="skill-fill" data-width="70"></div></div></div>
+          <div class="skill-card fade-in"><i class="fab fa-node-js skill-icon" style="color:#68a063;"></i><span>Node.js</span><div class="skill-bar"><div class="skill-fill" data-width="60"></div></div></div>
+        </div>
+      </div>
+      <div class="skills-category">
+        <h3 class="cat-title"><i class="fas fa-tools"></i> Tools</h3>
+        <div class="skills-grid">
+          <div class="skill-card fade-in"><i class="fab fa-git-alt skill-icon" style="color:#f05032;"></i><span>Git</span><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div></div>
+          <div class="skill-card fade-in"><i class="fab fa-github skill-icon" style="color:#fff;"></i><span>GitHub</span><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div></div>
+          <div class="skill-card fade-in"><i class="fas fa-terminal skill-icon" style="color:#22c55e;"></i><span>Terminal / CLI</span><div class="skill-bar"><div class="skill-fill" data-width="74"></div></div></div>
+          <div class="skill-card fade-in"><i class="fab fa-linux skill-icon" style="color:#fbbf24;"></i><span>Linux</span><div class="skill-bar"><div class="skill-fill" data-width="62"></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container">
+      <span class="section-label center">Portfolio</span>
+      <h2 class="section-title center">Project yang <span>pernah saya buat</span></h2>
+      <p class="section-subtitle">Beberapa hal yang sudah saya kerjakan</p>
       <div class="projects-grid">
         <div class="project-card fade-in">
-          <div class="project-img"><i class="fas fa-shopping-cart project-icon"></i></div>
+          <div class="project-img" style="background:linear-gradient(135deg,#1e3a8a,#2563eb);">
+            <i class="fas fa-globe project-icon"></i><div class="project-img-label">Web App</div>
+          </div>
           <div class="project-info">
-            <h3>E-Commerce Platform</h3>
-            <p>Platform belanja online lengkap dengan fitur keranjang, pembayaran, dan manajemen pesanan real-time.</p>
-            <div class="project-tags"><span>React</span><span>Node.js</span><span>MongoDB</span></div>
-            <div class="project-links"><a href="#"><i class="fas fa-external-link-alt"></i> Demo</a><a href="#"><i class="fab fa-github"></i> Kode</a></div>
+            <h3>CV Online Personal</h3>
+            <p>Website portofolio ini sendiri, dibangun dari nol pakai HTML, CSS, dan vanilla JS tanpa framework apapun.</p>
+            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <div class="project-links">
+              <a href="https://ahmadproasolo.github.io/" target="_blank"><i class="fas fa-external-link-alt"></i> Live</a>
+              <a href="https://github.com/ahmadproasolo/ahmadproasolo.github.io" target="_blank"><i class="fab fa-github"></i> Source</a>
+            </div>
           </div>
         </div>
         <div class="project-card fade-in">
-          <div class="project-img" style="background:linear-gradient(135deg,#a78bfa,#818cf8);"><i class="fas fa-tasks project-icon"></i></div>
+          <div class="project-img" style="background:linear-gradient(135deg,#065f46,#059669);">
+            <i class="fas fa-server project-icon"></i><div class="project-img-label">Backend</div>
+          </div>
           <div class="project-info">
-            <h3>Task Manager App</h3>
-            <p>Aplikasi manajemen tugas dengan fitur drag-and-drop, prioritas, notifikasi, dan sinkronisasi antar perangkat.</p>
-            <div class="project-tags"><span>Vue.js</span><span>Express</span><span>SQLite</span></div>
-            <div class="project-links"><a href="#"><i class="fas fa-external-link-alt"></i> Demo</a><a href="#"><i class="fab fa-github"></i> Kode</a></div>
+            <h3>REST API PHP</h3>
+            <p>Belajar bikin API dari scratch pakai PHP native, endpoint CRUD, autentikasi token, dan koneksi ke MySQL.</p>
+            <div class="project-tags"><span>PHP</span><span>MySQL</span><span>REST API</span></div>
+            <div class="project-links"><a href="https://github.com/ahmadproasolo" target="_blank"><i class="fab fa-github"></i> GitHub</a></div>
           </div>
         </div>
         <div class="project-card fade-in">
-          <div class="project-img" style="background:linear-gradient(135deg,#34d399,#059669);"><i class="fas fa-chart-line project-icon"></i></div>
+          <div class="project-img" style="background:linear-gradient(135deg,#4c1d95,#7c3aed);">
+            <i class="fab fa-python project-icon"></i><div class="project-img-label">Python</div>
+          </div>
           <div class="project-info">
-            <h3>Dashboard Analitik</h3>
-            <p>Dashboard interaktif untuk visualisasi data bisnis dengan grafik dinamis dan laporan yang dapat diunduh.</p>
-            <div class="project-tags"><span>Python</span><span>Django</span><span>Chart.js</span></div>
-            <div class="project-links"><a href="#"><i class="fas fa-external-link-alt"></i> Demo</a><a href="#"><i class="fab fa-github"></i> Kode</a></div>
+            <h3>Script Otomasi Python</h3>
+            <p>Kumpulan script Python buat otomasi tugas repetitif, scraping data, manipulasi file, dan notifikasi otomatis.</p>
+            <div class="project-tags"><span>Python</span><span>Automation</span><span>CLI</span></div>
+            <div class="project-links"><a href="https://github.com/ahmadproasolo" target="_blank"><i class="fab fa-github"></i> GitHub</a></div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===== CONTACT ===== -->
-  <section id="contact" class="section">
+  <!-- CONTACT -->
+  <section id="contact" class="section section-alt">
     <div class="container">
-      <h2 class="section-title">Hubungi <span>Saya</span></h2>
-      <p class="section-subtitle">Tertarik untuk berkolaborasi? Mari berbicara!</p>
+      <span class="section-label center">Kontak</span>
+      <h2 class="section-title center">Mari <span>ngobrol</span></h2>
+      <p class="section-subtitle">Punya project atau mau kolaborasi? Hubungi saya lewat salah satu channel ini</p>
       <div class="contact-grid">
-        <div class="contact-info fade-in">
-          <div class="contact-item">
-            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
-            <div><h4>Lokasi</h4><p>Jakarta, Indonesia</p></div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
-            <div><h4>Email</h4><p>email@anda.com</p></div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-icon"><i class="fas fa-phone"></i></div>
-            <div><h4>Telepon</h4><p>+62 812 3456 7890</p></div>
-          </div>
-          <div class="contact-socials">
-            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
-            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-          </div>
-        </div>
-        <form class="contact-form fade-in" id="contactForm">
-          <div class="form-group">
-            <label for="name">Nama Lengkap</label>
-            <input type="text" id="name" placeholder="Masukkan nama Anda" required />
-          </div>
-          <div class="form-group">
-            <label for="email">Email</label>
-            <input type="email" id="email" placeholder="email@contoh.com" required />
-          </div>
-          <div class="form-group">
-            <label for="subject">Subjek</label>
-            <input type="text" id="subject" placeholder="Perihal pesan" required />
-          </div>
-          <div class="form-group">
-            <label for="message">Pesan</label>
-            <textarea id="message" rows="5" placeholder="Tulis pesan Anda di sini..." required></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary btn-full">
-            <i class="fas fa-paper-plane"></i> Kirim Pesan
-          </button>
-          <p class="form-success" id="formSuccess">
-            <i class="fas fa-check-circle"></i> Pesan Anda berhasil terkirim!
-          </p>
-        </form>
+        <a href="mailto:sulaemaahmad67@gmail.com" class="contact-card fade-in">
+          <div class="contact-card-icon" style="background:rgba(234,67,53,0.1);color:#ea4335;"><i class="fas fa-envelope"></i></div>
+          <div><h4>Email</h4><p>sulaemaahmad67@gmail.com</p></div>
+          <i class="fas fa-arrow-right contact-arrow"></i>
+        </a>
+        <a href="https://wa.me/6281282925095" target="_blank" class="contact-card fade-in">
+          <div class="contact-card-icon" style="background:rgba(37,211,102,0.1);color:#25d366;"><i class="fab fa-whatsapp"></i></div>
+          <div><h4>WhatsApp</h4><p>0812-8292-5095</p></div>
+          <i class="fas fa-arrow-right contact-arrow"></i>
+        </a>
+        <a href="https://github.com/ahmadproasolo" target="_blank" class="contact-card fade-in">
+          <div class="contact-card-icon" style="background:rgba(255,255,255,0.05);color:#fff;"><i class="fab fa-github"></i></div>
+          <div><h4>GitHub</h4><p>ahmadproasolo</p></div>
+          <i class="fas fa-arrow-right contact-arrow"></i>
+        </a>
       </div>
     </div>
   </section>
 
-  <!-- ===== FOOTER ===== -->
+  <!-- FOOTER -->
   <footer>
     <div class="container footer-content">
-      <p>&#169; 2024 <strong>Nama Anda</strong>. Dibuat dengan <i class="fas fa-heart" style="color:#ef4444;"></i> menggunakan HTML, CSS &amp; JS</p>
+      <p>&#169; 2024 Ahmad Sulaeman, Dibuat sendiri dengan <i class="fas fa-heart" style="color:#ef4444;"></i></p>
       <button id="scrollTop" aria-label="Kembali ke atas"><i class="fas fa-arrow-up"></i></button>
     </div>
   </footer>
@@ -200,44 +212,3 @@
   <script src="script.js"></script>
 </body>
 </html>
-  <section id="about" class="section">
-    <div class="container">
-      <h2 class="section-title">Tentang <span>Saya</span></h2>
-      <div class="about-grid">
-        <div class="about-image fade-in">
-          <div class="about-img-wrapper">
-            <img src="https://api.dicebear.com/7.x/personas/svg?seed=MyCVAbout&backgroundColor=dbeafe" alt="Foto Profil" />
-          </div>
-        </div>
-        <div class="about-text fade-in">
-          <h3>Siapa Saya?</h3>
-          <p>Saya adalah seorang profesional dengan pengalaman di bidang teknologi dan pengembangan. Saya memiliki passion yang kuat dalam memecahkan masalah kompleks melalui pendekatan yang kreatif dan analitis.</p>
-          <p>Di luar pekerjaan, saya senang belajar hal-hal baru, berkontribusi pada proyek open-source, dan berbagi pengetahuan dengan komunitas.</p>
-          <div class="about-stats">
-            <div class="stat"><span class="stat-num" data-target="3">0</span>+<span class="stat-label">Tahun Pengalaman</span></div>
-            <div class="stat"><span class="stat-num" data-target="20">0</span>+<span class="stat-label">Proyek Selesai</span></div>
-            <div class="stat"><span class="stat-num" data-target="15">0</span>+<span class="stat-label">Klien Puas</span></div>
-          </div>
-          <a href="#" class="btn btn-primary"><i class="fas fa-download"></i> Unduh CV</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== SKILLS ===== -->
-  <section id="skills" class="section section-alt">
-    <div class="container">
-      <h2 class="section-title">Keahlian <span>Saya</span></h2>
-      <p class="section-subtitle">Teknologi dan tools yang saya kuasai</p>
-      <div class="skills-grid">
-        <div class="skill-card fade-in"><i class="fab fa-html5 skill-icon" style="color:#e44d26;"></i><span>HTML5</span><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div></div>
-        <div class="skill-card fade-in"><i class="fab fa-css3-alt skill-icon" style="color:#264de4;"></i><span>CSS3</span><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
-        <div class="skill-card fade-in"><i class="fab fa-js skill-icon" style="color:#f7df1e;"></i><span>JavaScript</span><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div></div>
-        <div class="skill-card fade-in"><i class="fab fa-python skill-icon" style="color:#3572A5;"></i><span>Python</span><div class="skill-bar"><div class="skill-fill" data-width="75"></div></div></div>
-        <div class="skill-card fade-in"><i class="fab fa-react skill-icon" style="color:#61dafb;"></i><span>React</span><div class="skill-bar"><div class="skill-fill" data-width="70"></div></div></div>
-        <div class="skill-card fade-in"><i class="fas fa-database skill-icon" style="color:#336791;"></i><span>SQL</span><div class="skill-bar"><div class="skill-fill" data-width="72"></div></div></div>
-        <div class="skill-card fade-in"><i class="fab fa-git-alt skill-icon" style="color:#f05032;"></i><span>Git</span><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
-        <div class="skill-card fade-in"><i class="fab fa-figma skill-icon" style="color:#a259ff;"></i><span>Figma</span><div class="skill-bar"><div class="skill-fill" data-width="65"></div></div></div>
-      </div>
-    </div>
-  </section>
